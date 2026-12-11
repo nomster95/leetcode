@@ -289,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/nomster95/leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/nomster95/leetcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nomster95/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nomster95/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/nomster95/leetcode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## String Matching
 |  |
@@ -1300,6 +1301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/nomster95/leetcode/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 | [3945-digit-frequency-score](https://github.com/nomster95/leetcode/tree/master/3945-digit-frequency-score) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/nomster95/leetcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/nomster95/leetcode/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/nomster95/leetcode/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/nomster95/leetcode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/nomster95/leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
