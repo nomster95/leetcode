@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/nomster95/leetcode/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/nomster95/leetcode/tree/master/0796-rotate-string) |
 | [0824-goat-latin](https://github.com/nomster95/leetcode/tree/master/0824-goat-latin) |
+| [0831-masking-personal-information](https://github.com/nomster95/leetcode/tree/master/0831-masking-personal-information) |
 | [0839-similar-string-groups](https://github.com/nomster95/leetcode/tree/master/0839-similar-string-groups) |
 | [0844-backspace-string-compare](https://github.com/nomster95/leetcode/tree/master/0844-backspace-string-compare) |
 | [0848-shifting-letters](https://github.com/nomster95/leetcode/tree/master/0848-shifting-letters) |
