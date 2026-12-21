@@ -5,7 +5,7 @@ class Solution:
         for x in adjList[i]:
             if not visited[x]:
                 self.dfs(x,adjList,visited)
-                
+
     def numberOfComponents(self, properties: List[List[int]], k: int) -> int:
         n = len(properties)
         adjList = []
@@ -13,15 +13,12 @@ class Solution:
         for _ in range(n):
             adjList.append([])
 
-        for i in range(n):
-            for j in range(n):
-                if i==j:
-                    continue
+        sets = [set(p) for p in properties]    
 
-                a = set(properties[i])
-                b = set(properties[j])
-                c = a.intersection(b)
-                if len(c)>=k:
+        for i in range(n):
+            for j in range(i+1,n):
+                if len(sets[i]&sets[j])>=k:
+                    
                     adjList[i].append(j)
                     adjList[j].append(i)
 
