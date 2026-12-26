@@ -1127,6 +1127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nomster95/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/nomster95/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3634-minimum-removals-to-balance-array](https://github.com/nomster95/leetcode/tree/master/3634-minimum-removals-to-balance-array) |
+| [3639-minimum-time-to-activate-string](https://github.com/nomster95/leetcode/tree/master/3639-minimum-time-to-activate-string) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/nomster95/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/nomster95/leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3663-find-the-least-frequent-digit](https://github.com/nomster95/leetcode/tree/master/3663-find-the-least-frequent-digit) |
@@ -1441,6 +1442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3134-find-the-median-of-the-uniqueness-array](https://github.com/nomster95/leetcode/tree/master/3134-find-the-median-of-the-uniqueness-array) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/nomster95/leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3634-minimum-removals-to-balance-array](https://github.com/nomster95/leetcode/tree/master/3634-minimum-removals-to-balance-array) |
+| [3639-minimum-time-to-activate-string](https://github.com/nomster95/leetcode/tree/master/3639-minimum-time-to-activate-string) |
 | [3722-lexicographically-smallest-string-after-reverse](https://github.com/nomster95/leetcode/tree/master/3722-lexicographically-smallest-string-after-reverse) |
 ## Bit Manipulation
 |  |
