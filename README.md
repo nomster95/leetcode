@@ -1206,6 +1206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/nomster95/leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/nomster95/leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/nomster95/leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/nomster95/leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/nomster95/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nomster95/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/nomster95/leetcode/tree/master/0172-factorial-trailing-zeroes) |
@@ -2322,6 +2323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/nomster95/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/nomster95/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/nomster95/leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/nomster95/leetcode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/nomster95/leetcode/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/nomster95/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nomster95/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -2366,6 +2368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/nomster95/leetcode/tree/master/0070-climbing-stairs) |
 | [0397-integer-replacement](https://github.com/nomster95/leetcode/tree/master/0397-integer-replacement) |
 | [1137-n-th-tribonacci-number](https://github.com/nomster95/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Greedy
