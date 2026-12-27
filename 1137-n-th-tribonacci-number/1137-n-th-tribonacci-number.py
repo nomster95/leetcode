@@ -1,20 +1,19 @@
 class Solution:
-    
-    def tribonacci(self, n: int) -> int:
-
-        if n == 0:
+    def rec(self,n,dp):
+        if n==0:
             return 0
-
-        if n <= 2:
+        if n==1 or n==2:
             return 1
 
-        t0, t1, t2 = 0, 1, 1
+        if dp[n]!=-1:
+            return dp[n]    
 
-        for _ in range(3, n + 1):
-            current = t0 + t1 + t2
-            t0 = t1
-            t1 = t2
-            t2 = current
 
-        return t2
+        dp[n] = self.rec(n-1,dp)+self.rec(n-2,dp)+self.rec(n-3,dp)
+        return dp[n]        
+    
+    def tribonacci(self, n: int) -> int:
+        dp = [-1]*(n+1)
+
+        return self.rec(n,dp)
         
