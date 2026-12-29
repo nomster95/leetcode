@@ -1062,6 +1062,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/nomster95/leetcode/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2895-minimum-processing-time](https://github.com/nomster95/leetcode/tree/master/2895-minimum-processing-time) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/nomster95/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/nomster95/leetcode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2931-maximum-spending-after-buying-items](https://github.com/nomster95/leetcode/tree/master/2931-maximum-spending-after-buying-items) |
 | [2933-high-access-employees](https://github.com/nomster95/leetcode/tree/master/2933-high-access-employees) |
 | [2942-find-words-containing-character](https://github.com/nomster95/leetcode/tree/master/2942-find-words-containing-character) |
@@ -2371,6 +2372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2560-house-robber-iv](https://github.com/nomster95/leetcode/tree/master/2560-house-robber-iv) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/nomster95/leetcode/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/nomster95/leetcode/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/nomster95/leetcode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/nomster95/leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/nomster95/leetcode/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/nomster95/leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -3215,9 +3217,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/nomster95/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/nomster95/leetcode/tree/master/0518-coin-change-ii) |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/nomster95/leetcode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/nomster95/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/nomster95/leetcode/tree/master/0518-coin-change-ii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/nomster95/leetcode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 <!---LeetCode Topics End-->
