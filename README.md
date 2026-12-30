@@ -2377,6 +2377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2560-house-robber-iv](https://github.com/nomster95/leetcode/tree/master/2560-house-robber-iv) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/nomster95/leetcode/tree/master/2606-find-the-substring-with-maximum-cost) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/nomster95/leetcode/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [2787-ways-to-express-an-integer-as-sum-of-powers](https://github.com/nomster95/leetcode/tree/master/2787-ways-to-express-an-integer-as-sum-of-powers) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/nomster95/leetcode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/nomster95/leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/nomster95/leetcode/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
