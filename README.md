@@ -2682,6 +2682,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1291-sequential-digits](https://github.com/nomster95/leetcode/tree/master/1291-sequential-digits) |
 | [1534-count-good-triplets](https://github.com/nomster95/leetcode/tree/master/1534-count-good-triplets) |
 | [1638-count-substrings-that-differ-by-one-character](https://github.com/nomster95/leetcode/tree/master/1638-count-substrings-that-differ-by-one-character) |
+| [1761-minimum-degree-of-a-connected-trio-in-a-graph](https://github.com/nomster95/leetcode/tree/master/1761-minimum-degree-of-a-connected-trio-in-a-graph) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/nomster95/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1952-three-divisors](https://github.com/nomster95/leetcode/tree/master/1952-three-divisors) |
 | [1995-count-special-quadruplets](https://github.com/nomster95/leetcode/tree/master/1995-count-special-quadruplets) |
@@ -2852,6 +2853,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/nomster95/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1584-min-cost-to-connect-all-points](https://github.com/nomster95/leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1615-maximal-network-rank](https://github.com/nomster95/leetcode/tree/master/1615-maximal-network-rank) |
+| [1761-minimum-degree-of-a-connected-trio-in-a-graph](https://github.com/nomster95/leetcode/tree/master/1761-minimum-degree-of-a-connected-trio-in-a-graph) |
 | [1791-find-center-of-star-graph](https://github.com/nomster95/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2050-parallel-courses-iii](https://github.com/nomster95/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2101-detonate-the-maximum-bombs](https://github.com/nomster95/leetcode/tree/master/2101-detonate-the-maximum-bombs) |
