@@ -1462,6 +1462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/nomster95/leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3639-minimum-time-to-activate-string](https://github.com/nomster95/leetcode/tree/master/3639-minimum-time-to-activate-string) |
 | [3722-lexicographically-smallest-string-after-reverse](https://github.com/nomster95/leetcode/tree/master/3722-lexicographically-smallest-string-after-reverse) |
+| [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/nomster95/leetcode/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -2230,6 +2231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3310-remove-methods-from-project](https://github.com/nomster95/leetcode/tree/master/3310-remove-methods-from-project) |
 | [3493-properties-graph](https://github.com/nomster95/leetcode/tree/master/3493-properties-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nomster95/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/nomster95/leetcode/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -2882,6 +2884,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/nomster95/leetcode/tree/master/3620-network-recovery-pathways) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/nomster95/leetcode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/nomster95/leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
+| [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/nomster95/leetcode/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nomster95/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/nomster95/leetcode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Bucket Sort
